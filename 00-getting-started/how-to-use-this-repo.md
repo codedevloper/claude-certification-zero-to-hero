@@ -1,6 +1,6 @@
 # How to Use This Repository
 
-> **Level:** Beginner · **Time:** ~20 min · **Exam relevance:** orientation for CCAO-F and CCAR-P
+> **Level:** Beginner · **Time:** ~20 min · **Exam relevance:** orientation for CCAO-F, CCAR-F and CCAR-P
 
 ## In plain English
 
@@ -78,7 +78,7 @@ flowchart LR
 2. **Practise.** Do the lab or the in-app exercise. Doing beats reading.
 3. **Check.** Answer [practice questions](../17-practice-questions/README.md) for the domain and review [flashcards](../23-flashcards/README.md).
 4. **Review.** Every few days, revisit what you got wrong. Each roadmap schedules revision milestones.
-5. **Milestone.** Near the end, sit [mock exams](../18-mock-examinations/README.md) and complete the track's readiness assessment ([CCAO-F](../16-certification-tracks/ccao-f/readiness-assessment.md), [CCAR-P](../16-certification-tracks/ccar-p/readiness-assessment.md)).
+5. **Milestone.** Near the end, sit [mock exams](../18-mock-examinations/README.md) and complete the track's readiness assessment ([CCAO-F](../16-certification-tracks/ccao-f/readiness-assessment.md), [CCAR-F](../16-certification-tracks/ccar-f/readiness-assessment.md), [CCAR-P](../16-certification-tracks/ccar-p/readiness-assessment.md)).
 
 ### Objective IDs
 

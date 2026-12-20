@@ -1,6 +1,6 @@
 # Module 00: Getting Started
 
-> **Level:** Beginner · **Time:** ~1.5 hours · **Exam relevance:** orientation for CCAO-F and CCAR-P
+> **Level:** Beginner · **Time:** ~1.5 hours · **Exam relevance:** orientation for CCAO-F, CCAR-F and CCAR-P
 
 Welcome. This repository takes you from your very first prompt to designing production-ready systems with Claude, and prepares you for Anthropic's Claude certifications along the way. You do not need any prior experience with AI. You do not need to be a programmer, either, unless you choose the architect track.
 
