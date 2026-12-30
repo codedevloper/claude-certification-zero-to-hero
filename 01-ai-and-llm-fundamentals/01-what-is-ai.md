@@ -79,7 +79,7 @@ Consider three ways to sort incoming customer emails at a fictional company into
 
 | Approach | How it works | Strength | Weakness |
 |---|---|---|---|
-| Rules | `if "invoice" in subject: billing` | Predictable, cheap, easy to audit | Breaks on wording it has not seen ("my bill looks wrong") |
+| Rules | `if "invoice" in subject: billing` | Predictable, cheap, easy to audit | Misses billing emails without "invoice" in the subject ("my bill looks wrong") |
 | Classic ML classifier | Trained on 50,000 past emails labelled by staff | Handles varied wording well | Needs lots of labelled data; only does this one job |
 | LLM | Asked in plain English to sort each email and explain why | Works with no training data; can explain its choice; handles new categories by changing the instruction | Costs more per email; can occasionally be inconsistent, so outputs need checking |
 
