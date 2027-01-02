@@ -154,7 +154,7 @@ instruction "match the tone, length and structure, not the wording".
 
 Two lessons came out of their evaluation. First, the multi-day example had a long apology paragraph, and every draft
 copied it, so they trimmed it. Second, when the regulator changed the required wording for estimated restoration
-times, the old examples kept producing the old wording until the examples themselves were updated. They now version
+times, drafts continued to use the old wording until the examples were updated. They now version
 examples in the same repository as the prompt and review both together.
 
 ## Common mistakes
